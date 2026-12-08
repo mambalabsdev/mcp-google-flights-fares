@@ -1,0 +1,25 @@
+{
+  "name": "mcp-google-flights-fares",
+  "version": "1.0.4",
+  "description": "MCP server for Google Flights Fares: flight prices by route and date from Google Flights.",
+  "mcpServers": {
+    "mcp-google-flights-fares": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-flights-fares"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

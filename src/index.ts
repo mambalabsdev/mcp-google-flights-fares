@@ -231,6 +231,7 @@ server.registerTool(
       max_flights_per_search: z.number().optional().describe("1 to 100. Default 30. The actor reads the flight list Google renders on the search page, usually 6 to 35 options."),
       nonstop_only: z.boolean().optional().describe("true: keep only nonstop options; others are left out and not charged. Default false."),
       dedupe: z.boolean().optional().describe("true (default): an option already returned for the same route and dates in this run is skipped and not charged."),
+      state_key: z.string().optional().describe("Optional. Names the fare history, for example nyc-la-weekly. With it, each search summary row adds the last run's lowest fare (previous_lowest_price), the change (price_change), and when that run was (previous_check_at). Empty keeps no history."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },

@@ -92,6 +92,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `max_flights_per_search` | number | no | 1 to 100. Default 30. The actor reads the flight list Google renders on the search page, usually 6 to 35 options. |
 | `nonstop_only` | boolean | no | true: keep only nonstop options; others are left out and not charged. Default false. |
 | `dedupe` | boolean | no | true (default): an option already returned for the same route and dates in this run is skipped and not charged. |
+| `state_key` | string | no | Optional. Names the fare history, for example nyc-la-weekly. With it, each search summary row adds the last run's lowest fare (previous_lowest_price), the change (price_change), and when that run was (previous_check_at). Empty keeps no history. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing

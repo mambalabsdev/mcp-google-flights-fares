@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Google Flights Fares actor on Apify. Google Flights fares as rows.
 
+![Google Flights Fares output sample](docs/screenshots/google-flights-fares.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
